@@ -1,0 +1,21 @@
+{
+  "name": "canimarkdown",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Which Markdown works in which app",
+  "homepage": "https://canimarkdown.github.io",
+  "repository": "github:canimarkdown/canimarkdown.github.io",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.js",
+    "start": "node src/build.js && node src/serve.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "marked": "^18.4.4"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Notion",
+  "kind": "notes",
+  "checked": "2026-12-27",
+  "note": "These are the rules for text you type. Markdown that you paste may convert differently.",
+  "proofs": {
+    "shortcuts": "https://www.notion.com/help/keyboard-shortcuts"
+  },
+  "features": {
+    "bold": { "support": "yes", "proof": "shortcuts" },
+    "italic": { "support": "yes", "proof": "shortcuts" },
+    "strikethrough": { "support": "other", "write": "~text~", "proof": "shortcuts" },
+    "heading": { "support": "yes", "note": "Levels 1 to 3.", "proof": "shortcuts" },
+    "bulleted-list": { "support": "yes", "proof": "shortcuts" },
+    "numbered-list": { "support": "yes", "proof": "shortcuts" },
+    "nested-list": { "support": "other", "write": "Tab before the item", "proof": "shortcuts" },
+    "task-list": { "support": "other", "write": "[] text", "proof": "shortcuts" },
+    "inline-code": { "support": "yes", "proof": "shortcuts" },
+    "blockquote": { "support": "other", "write": "\" text", "note": "Typing > makes a toggle list instead.", "proof": "shortcuts" },
+    "horizontal-rule": { "support": "yes", "proof": "shortcuts" }
+  }
+}

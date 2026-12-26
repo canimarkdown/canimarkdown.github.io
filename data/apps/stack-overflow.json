@@ -1,0 +1,26 @@
+{
+  "name": "Stack Overflow",
+  "kind": "code",
+  "checked": "2026-12-27",
+  "proofs": {
+    "help": "https://stackoverflow.com/editing-help"
+  },
+  "features": {
+    "bold": { "support": "yes", "proof": "help" },
+    "italic": { "support": "yes", "proof": "help" },
+    "heading": { "support": "yes", "proof": "help" },
+    "bulleted-list": { "support": "yes", "proof": "help" },
+    "numbered-list": { "support": "yes", "proof": "help" },
+    "nested-list": { "support": "yes", "note": "Indent four spaces for each level.", "proof": "help" },
+    "link": { "support": "yes", "proof": "help" },
+    "image": { "support": "yes", "proof": "help" },
+    "inline-code": { "support": "yes", "proof": "help" },
+    "code-block": { "support": "yes", "proof": "help" },
+    "syntax-highlighting": { "support": "other", "write": "```lang-js", "note": "A tag name such as javascript also works.", "proof": "help" },
+    "blockquote": { "support": "yes", "proof": "help" },
+    "table": { "support": "yes", "proof": "help" },
+    "horizontal-rule": { "support": "yes", "proof": "help" },
+    "spoiler": { "support": "other", "write": ">! text", "proof": "help" },
+    "html": { "support": "yes", "note": "Only a small set of tags.", "proof": "help" }
+  }
+}

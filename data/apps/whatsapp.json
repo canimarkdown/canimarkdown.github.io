@@ -1,0 +1,18 @@
+{
+  "name": "WhatsApp",
+  "kind": "chat",
+  "checked": "2026-12-27",
+  "proofs": {
+    "faq": "https://faq.whatsapp.com/539178204879377"
+  },
+  "features": {
+    "bold": { "support": "other", "write": "*text*", "proof": "faq" },
+    "italic": { "support": "other", "write": "_text_", "note": "*text* makes bold text in WhatsApp.", "proof": "faq" },
+    "strikethrough": { "support": "other", "write": "~text~", "proof": "faq" },
+    "bulleted-list": { "support": "yes", "proof": "faq" },
+    "numbered-list": { "support": "yes", "proof": "faq" },
+    "inline-code": { "support": "yes", "proof": "faq" },
+    "code-block": { "support": "yes", "note": "Shown in a fixed-width font.", "proof": "faq" },
+    "blockquote": { "support": "yes", "proof": "faq" }
+  }
+}

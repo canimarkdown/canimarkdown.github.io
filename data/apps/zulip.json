@@ -1,0 +1,25 @@
+{
+  "name": "Zulip",
+  "kind": "chat",
+  "checked": "2026-12-27",
+  "proofs": {
+    "docs": "https://zulip.com/help/format-your-message-using-markdown"
+  },
+  "features": {
+    "bold": { "support": "yes", "proof": "docs" },
+    "italic": { "support": "yes", "proof": "docs" },
+    "strikethrough": { "support": "yes", "proof": "docs" },
+    "bulleted-list": { "support": "yes", "proof": "docs" },
+    "numbered-list": { "support": "yes", "proof": "docs" },
+    "nested-list": { "support": "yes", "proof": "docs" },
+    "link": { "support": "yes", "proof": "docs" },
+    "inline-code": { "support": "yes", "proof": "docs" },
+    "code-block": { "support": "yes", "proof": "docs" },
+    "syntax-highlighting": { "support": "yes", "proof": "docs" },
+    "blockquote": { "support": "yes", "proof": "docs" },
+    "table": { "support": "yes", "proof": "docs" },
+    "horizontal-rule": { "support": "yes", "proof": "docs" },
+    "spoiler": { "support": "other", "write": "```spoiler title", "note": "Close the block with ``` on its own line.", "proof": "docs" },
+    "math": { "support": "other", "write": "$$x^2$$", "proof": "docs" }
+  }
+}

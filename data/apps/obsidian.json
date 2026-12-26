@@ -1,0 +1,34 @@
+{
+  "name": "Obsidian",
+  "kind": "notes",
+  "checked": "2026-12-27",
+  "proofs": {
+    "basics": "https://obsidian.md/help/syntax",
+    "advanced": "https://obsidian.md/help/advanced-syntax",
+    "callouts": "https://obsidian.md/help/callouts",
+    "html": "https://obsidian.md/help/html"
+  },
+  "features": {
+    "bold": { "support": "yes", "proof": "basics" },
+    "italic": { "support": "yes", "proof": "basics" },
+    "strikethrough": { "support": "yes", "proof": "basics" },
+    "heading": { "support": "yes", "proof": "basics" },
+    "bulleted-list": { "support": "yes", "proof": "basics" },
+    "numbered-list": { "support": "yes", "proof": "basics" },
+    "nested-list": { "support": "yes", "proof": "basics" },
+    "task-list": { "support": "yes", "proof": "basics" },
+    "link": { "support": "yes", "proof": "basics" },
+    "image": { "support": "yes", "proof": "basics" },
+    "inline-code": { "support": "yes", "proof": "basics" },
+    "code-block": { "support": "yes", "proof": "basics" },
+    "syntax-highlighting": { "support": "yes", "proof": "basics" },
+    "blockquote": { "support": "yes", "proof": "basics" },
+    "table": { "support": "yes", "proof": "advanced" },
+    "horizontal-rule": { "support": "yes", "proof": "basics" },
+    "footnote": { "support": "yes", "proof": "basics" },
+    "alert": { "support": "yes", "note": "Obsidian calls these callouts.", "proof": "callouts" },
+    "math": { "support": "yes", "proof": "advanced" },
+    "diagram": { "support": "yes", "proof": "advanced" },
+    "html": { "support": "yes", "proof": "html" }
+  }
+}

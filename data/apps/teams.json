@@ -1,0 +1,21 @@
+{
+  "name": "Microsoft Teams",
+  "kind": "chat",
+  "checked": "2026-12-27",
+  "note": "Works while typing on desktop and web. The mobile app shows formatted messages but cannot create them.",
+  "proofs": {
+    "docs": "https://support.microsoft.com/en-us/office/use-markdown-formatting-in-microsoft-teams-4d10bd65-55e2-4b2d-a1f3-2bebdcd2c772"
+  },
+  "features": {
+    "bold": { "support": "other", "write": "*text*", "proof": "docs" },
+    "italic": { "support": "other", "write": "_text_", "note": "*text* makes bold text in Teams.", "proof": "docs" },
+    "strikethrough": { "support": "other", "write": "~text~", "proof": "docs" },
+    "heading": { "support": "yes", "note": "Levels 1 to 3.", "proof": "docs" },
+    "bulleted-list": { "support": "yes", "proof": "docs" },
+    "numbered-list": { "support": "yes", "proof": "docs" },
+    "link": { "support": "yes", "proof": "docs" },
+    "inline-code": { "support": "yes", "proof": "docs" },
+    "code-block": { "support": "yes", "proof": "docs" },
+    "blockquote": { "support": "yes", "proof": "docs" }
+  }
+}

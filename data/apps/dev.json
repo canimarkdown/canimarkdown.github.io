@@ -1,0 +1,22 @@
+{
+  "name": "DEV",
+  "kind": "code",
+  "checked": "2026-12-27",
+  "proofs": {
+    "guide": "https://dev.to/p/editor_guide"
+  },
+  "features": {
+    "bold": { "support": "yes", "proof": "guide" },
+    "italic": { "support": "yes", "proof": "guide" },
+    "heading": { "support": "yes", "proof": "guide" },
+    "bulleted-list": { "support": "yes", "proof": "guide" },
+    "numbered-list": { "support": "yes", "proof": "guide" },
+    "link": { "support": "yes", "proof": "guide" },
+    "image": { "support": "yes", "proof": "guide" },
+    "inline-code": { "support": "yes", "proof": "guide" },
+    "code-block": { "support": "yes", "proof": "guide" },
+    "spoiler": { "support": "other", "write": "{% spoiler title %} text {% endspoiler %}", "proof": "guide" },
+    "math": { "support": "other", "write": "{% katex inline %} x^2 {% endkatex %}", "proof": "guide" },
+    "html": { "support": "yes", "proof": "guide" }
+  }
+}

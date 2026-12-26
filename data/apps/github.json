@@ -1,0 +1,38 @@
+{
+  "name": "GitHub",
+  "kind": "code",
+  "checked": "2026-12-27",
+  "proofs": {
+    "basics": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax",
+    "tables": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables",
+    "code": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks",
+    "details": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections",
+    "math": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions",
+    "diagrams": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams",
+    "spec": "https://github.github.com/gfm/"
+  },
+  "features": {
+    "bold": { "support": "yes", "proof": "basics" },
+    "italic": { "support": "yes", "proof": "basics" },
+    "strikethrough": { "support": "yes", "proof": "basics" },
+    "heading": { "support": "yes", "proof": "basics" },
+    "bulleted-list": { "support": "yes", "proof": "basics" },
+    "numbered-list": { "support": "yes", "proof": "basics" },
+    "nested-list": { "support": "yes", "proof": "basics" },
+    "task-list": { "support": "yes", "proof": "basics" },
+    "link": { "support": "yes", "proof": "basics" },
+    "image": { "support": "yes", "proof": "basics" },
+    "inline-code": { "support": "yes", "proof": "basics" },
+    "code-block": { "support": "yes", "proof": "basics" },
+    "syntax-highlighting": { "support": "yes", "proof": "code" },
+    "blockquote": { "support": "yes", "proof": "basics" },
+    "table": { "support": "yes", "proof": "tables" },
+    "horizontal-rule": { "support": "yes", "proof": "spec" },
+    "footnote": { "support": "yes", "proof": "basics" },
+    "alert": { "support": "yes", "proof": "basics" },
+    "spoiler": { "support": "other", "write": "<details>text</details>", "note": "A collapsed section is the closest match.", "proof": "details" },
+    "math": { "support": "yes", "proof": "math" },
+    "diagram": { "support": "yes", "proof": "diagrams" },
+    "html": { "support": "yes", "note": "GitHub removes some tags, such as script and style.", "proof": "spec" }
+  }
+}

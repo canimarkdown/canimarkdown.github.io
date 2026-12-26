@@ -1,0 +1,21 @@
+{
+  "name": "Slack",
+  "kind": "chat",
+  "checked": "2026-12-27",
+  "note": "The text rules apply when \"Format messages with markup\" is on in Preferences. The list rules apply when it is off.",
+  "proofs": {
+    "markup": "https://slack.com/help/articles/360039953113-Format-your-messages-in-Slack-with-markup",
+    "lists": "https://slack.com/help/articles/202288908-Format-your-messages-in-Slack"
+  },
+  "features": {
+    "bold": { "support": "other", "write": "*text*", "proof": "markup" },
+    "italic": { "support": "other", "write": "_text_", "note": "*text* makes bold text in Slack.", "proof": "markup" },
+    "strikethrough": { "support": "other", "write": "~text~", "proof": "markup" },
+    "bulleted-list": { "support": "other", "write": "* text", "proof": "lists" },
+    "numbered-list": { "support": "yes", "proof": "lists" },
+    "link": { "support": "yes", "proof": "markup" },
+    "inline-code": { "support": "yes", "proof": "markup" },
+    "code-block": { "support": "yes", "proof": "markup" },
+    "blockquote": { "support": "yes", "proof": "markup" }
+  }
+}

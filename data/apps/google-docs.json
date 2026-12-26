@@ -1,0 +1,16 @@
+{
+  "name": "Google Docs",
+  "kind": "notes",
+  "checked": "2026-12-27",
+  "note": "These are the rules for text you type. To paste Markdown, right-click and choose \"Paste from Markdown\".",
+  "proofs": {
+    "docs": "https://support.google.com/docs/answer/12014036?hl=en"
+  },
+  "features": {
+    "bold": { "support": "yes", "proof": "docs" },
+    "italic": { "support": "yes", "proof": "docs" },
+    "strikethrough": { "support": "other", "write": "~text~", "proof": "docs" },
+    "heading": { "support": "yes", "proof": "docs" },
+    "link": { "support": "yes", "proof": "docs" }
+  }
+}

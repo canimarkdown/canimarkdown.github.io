@@ -1,0 +1,18 @@
+{
+  "name": "Discord",
+  "kind": "chat",
+  "checked": "2026-12-27",
+  "proofs": {
+    "blog": "https://discord.com/blog/make-your-discord-messages-bold-italic-underlined-and-more"
+  },
+  "features": {
+    "bold": { "support": "yes", "proof": "blog" },
+    "italic": { "support": "yes", "proof": "blog" },
+    "strikethrough": { "support": "yes", "proof": "blog" },
+    "heading": { "support": "yes", "note": "Levels 1 to 3.", "proof": "blog" },
+    "bulleted-list": { "support": "yes", "proof": "blog" },
+    "nested-list": { "support": "other", "write": "- - text", "proof": "blog" },
+    "link": { "support": "yes", "proof": "blog" },
+    "spoiler": { "support": "yes", "proof": "blog" }
+  }
+}

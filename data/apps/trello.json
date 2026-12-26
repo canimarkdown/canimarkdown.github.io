@@ -1,0 +1,22 @@
+{
+  "name": "Trello",
+  "kind": "code",
+  "checked": "2026-12-27",
+  "proofs": {
+    "docs": "https://support.atlassian.com/trello/docs/how-to-format-your-text-in-trello/"
+  },
+  "features": {
+    "bold": { "support": "yes", "proof": "docs" },
+    "italic": { "support": "yes", "proof": "docs" },
+    "strikethrough": { "support": "yes", "proof": "docs" },
+    "heading": { "support": "yes", "proof": "docs" },
+    "bulleted-list": { "support": "yes", "proof": "docs" },
+    "numbered-list": { "support": "yes", "proof": "docs" },
+    "nested-list": { "support": "other", "write": "Tab before the item", "proof": "docs" },
+    "link": { "support": "yes", "proof": "docs" },
+    "inline-code": { "support": "yes", "proof": "docs" },
+    "code-block": { "support": "yes", "proof": "docs" },
+    "blockquote": { "support": "yes", "note": "A quote inside a quote is not supported.", "proof": "docs" },
+    "horizontal-rule": { "support": "yes", "proof": "docs" }
+  }
+}

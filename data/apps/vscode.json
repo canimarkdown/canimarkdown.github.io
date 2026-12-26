@@ -1,0 +1,26 @@
+{
+  "name": "VS Code preview",
+  "kind": "code",
+  "checked": "2026-12-27",
+  "note": "The built-in preview follows the CommonMark spec, so the basic features link there.",
+  "proofs": {
+    "docs": "https://code.visualstudio.com/docs/languages/markdown",
+    "commonmark": "https://spec.commonmark.org/current/"
+  },
+  "features": {
+    "bold": { "support": "yes", "proof": "commonmark" },
+    "italic": { "support": "yes", "proof": "commonmark" },
+    "heading": { "support": "yes", "proof": "commonmark" },
+    "bulleted-list": { "support": "yes", "proof": "commonmark" },
+    "numbered-list": { "support": "yes", "proof": "commonmark" },
+    "nested-list": { "support": "yes", "proof": "commonmark" },
+    "link": { "support": "yes", "proof": "commonmark" },
+    "image": { "support": "yes", "proof": "commonmark" },
+    "inline-code": { "support": "yes", "proof": "commonmark" },
+    "code-block": { "support": "yes", "proof": "commonmark" },
+    "blockquote": { "support": "yes", "proof": "commonmark" },
+    "horizontal-rule": { "support": "yes", "proof": "commonmark" },
+    "math": { "support": "yes", "proof": "docs" },
+    "diagram": { "support": "yes", "proof": "docs" }
+  }
+}
