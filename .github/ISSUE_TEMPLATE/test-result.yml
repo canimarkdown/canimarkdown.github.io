@@ -1,0 +1,71 @@
+name: Test result
+description: Tell us what happened when you tried a feature in an app
+title: "Test result: "
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - "DEV"
+        - "Discord"
+        - "GitHub"
+        - "GitLab"
+        - "Google Chat"
+        - "Google Docs"
+        - "Jira"
+        - "Mattermost"
+        - "Microsoft Teams"
+        - "Notion"
+        - "Obsidian"
+        - "Slack"
+        - "Stack Overflow"
+        - "Trello"
+        - "VS Code preview"
+        - "WhatsApp"
+        - "Zulip"
+        - "Another app"
+    validations:
+      required: true
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Feature
+      options:
+        - "Bold"
+        - "Italic"
+        - "Strikethrough"
+        - "Heading"
+        - "Bulleted list"
+        - "Numbered list"
+        - "Nested list"
+        - "Task list"
+        - "Link"
+        - "Image"
+        - "Inline code"
+        - "Code block"
+        - "Code colours"
+        - "Quote"
+        - "Table"
+        - "Divider line"
+        - "Footnote"
+        - "Alert box"
+        - "Spoiler"
+        - "Math"
+        - "Mermaid diagram"
+        - "HTML tags"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you type, and what did the app show?
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Proof
+      description: A link to the app's help page, or a screenshot. Hide names and private messages.
+    validations:
+      required: true
