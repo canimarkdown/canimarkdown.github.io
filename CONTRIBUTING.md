@@ -1,5 +1,7 @@
 # Adding an answer
 
+If you do not want to edit files, [send a test result](https://github.com/canimarkdown/canimarkdown.github.io/issues/new?template=test-result.yml) instead.
+
 Each app has one file in `data/apps`. Each line in `features` is one cell in the table:
 
 ```json
